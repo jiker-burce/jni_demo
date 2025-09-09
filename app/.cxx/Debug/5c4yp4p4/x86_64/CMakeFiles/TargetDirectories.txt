@@ -1,0 +1,3 @@
+/Users/gujinhe/my-tool/rust/jni_demo/app/.cxx/Debug/5c4yp4p4/x86_64/CMakeFiles/rustndk.dir
+/Users/gujinhe/my-tool/rust/jni_demo/app/.cxx/Debug/5c4yp4p4/x86_64/CMakeFiles/edit_cache.dir
+/Users/gujinhe/my-tool/rust/jni_demo/app/.cxx/Debug/5c4yp4p4/x86_64/CMakeFiles/rebuild_cache.dir

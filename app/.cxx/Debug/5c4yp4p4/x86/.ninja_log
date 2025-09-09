@@ -1,0 +1,6 @@
+# ninja log v5
+0	1980	1757394753591916237	CMakeFiles/rustndk.dir/native-lib.cpp.o	4047aca7f0c0721f
+1984	2270	1757394753879748001	/Users/gujinhe/my-tool/rust/jni_demo/app/build/intermediates/cxx/Debug/5c4yp4p4/obj/x86/librustndk.so	fcc9f763b608ca95
+0	22	0	clean	163830ed6a72a1db
+1	1040	1757395105664242591	CMakeFiles/rustndk.dir/native-lib.cpp.o	4047aca7f0c0721f
+1041	1225	1757395105848734095	/Users/gujinhe/my-tool/rust/jni_demo/app/build/intermediates/cxx/Debug/5c4yp4p4/obj/x86/librustndk.so	fcc9f763b608ca95

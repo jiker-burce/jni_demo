@@ -1,0 +1,1 @@
+/Users/gujinhe/my-tool/rust/jni_demo/app/src/main/cpp/CMakeLists.txt

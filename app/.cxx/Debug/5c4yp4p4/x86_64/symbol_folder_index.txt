@@ -1,0 +1,1 @@
+/Users/gujinhe/my-tool/rust/jni_demo/app/build/intermediates/cxx/Debug/5c4yp4p4/obj/x86_64

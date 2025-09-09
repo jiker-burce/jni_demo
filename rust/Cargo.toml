@@ -1,0 +1,14 @@
+[package]
+name = "android_rust_lib"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "android_rust_lib"
+crate-type = ["cdylib"]
+
+[dependencies]
+jni = { version = "0.21", default-features = false }
+
+[target.'cfg(target_os = "android")'.dependencies]
+jni = { version = "0.21", default-features = false }

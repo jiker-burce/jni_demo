@@ -1,0 +1,38 @@
+{
+  "buildFiles": [
+    "/Users/gujinhe/my-tool/rust/jni_demo/app/src/main/cpp/CMakeLists.txt"
+  ],
+  "cleanCommandsComponents": [
+    [
+      "/Users/gujinhe/Library/Android/sdk/cmake/3.22.1/bin/ninja",
+      "-C",
+      "/Users/gujinhe/my-tool/rust/jni_demo/app/.cxx/Debug/5c4yp4p4/x86",
+      "clean"
+    ]
+  ],
+  "buildTargetsCommandComponents": [
+    "/Users/gujinhe/Library/Android/sdk/cmake/3.22.1/bin/ninja",
+    "-C",
+    "/Users/gujinhe/my-tool/rust/jni_demo/app/.cxx/Debug/5c4yp4p4/x86",
+    "{LIST_OF_TARGETS_TO_BUILD}"
+  ],
+  "libraries": {
+    "rustndk::@6890427a1f51a3e7e1df": {
+      "toolchain": "toolchain",
+      "abi": "x86",
+      "artifactName": "rustndk",
+      "output": "/Users/gujinhe/my-tool/rust/jni_demo/app/build/intermediates/cxx/Debug/5c4yp4p4/obj/x86/librustndk.so",
+      "runtimeFiles": []
+    }
+  },
+  "toolchains": {
+    "toolchain": {
+      "cCompilerExecutable": "/Users/gujinhe/Library/Android/sdk/ndk/25.1.8937393/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang.lld",
+      "cppCompilerExecutable": "/Users/gujinhe/Library/Android/sdk/ndk/25.1.8937393/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang++.lld"
+    }
+  },
+  "cFileExtensions": [],
+  "cppFileExtensions": [
+    "cpp"
+  ]
+}

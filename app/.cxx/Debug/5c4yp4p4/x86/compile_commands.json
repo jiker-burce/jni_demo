@@ -1,0 +1,7 @@
+[
+{
+  "directory": "/Users/gujinhe/my-tool/rust/jni_demo/app/.cxx/Debug/5c4yp4p4/x86",
+  "command": "/Users/gujinhe/Library/Android/sdk/ndk/25.1.8937393/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang++ --target=i686-none-linux-android24 --sysroot=/Users/gujinhe/Library/Android/sdk/ndk/25.1.8937393/toolchains/llvm/prebuilt/darwin-x86_64/sysroot -Drustndk_EXPORTS -I/Users/gujinhe/my-tool/rust/jni_demo/app/src/main/cpp -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=c++17 -fno-limit-debug-info  -fPIC -o CMakeFiles/rustndk.dir/native-lib.cpp.o -c /Users/gujinhe/my-tool/rust/jni_demo/app/src/main/cpp/native-lib.cpp",
+  "file": "/Users/gujinhe/my-tool/rust/jni_demo/app/src/main/cpp/native-lib.cpp"
+}
+]
